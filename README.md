@@ -60,7 +60,7 @@ The hosted server exposes the public capability catalog published in the canonic
 - Identity diagnostics, merge suggestions, and customer merges
 - Product feedback submission
 
-The server also exposes read-only SQL views for `activity`, `customers`, `users`, and `revenue`.
+The server also exposes read-only SQL views for `activity`, `customers`, `users`, `revenue`, and `customer_metrics_weekly`.
 
 Keep detailed tool names, descriptions, and schemas in the canonical server card, MCP docs, and Platform Capabilities docs rather than copying them here.
 
